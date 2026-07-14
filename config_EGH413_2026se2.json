@@ -1,0 +1,21 @@
+{
+  "csv_file": "QUTDigitalWorkplace-Example.csv",
+  "calendar_name": "Teaching YYYYseZ",
+  "mailbox": "unit.coordinator@qut.edu.au",
+  "unit_name": "EGHXXX",
+  "category": "Teaching",
+  "week0_start": "YYYY-MM-DD",
+  "semester_break_start": 9,
+  "emails_to_add": [
+    "unit.coordinator@qut.edu.au",
+    "some.instructor@qut.edu.au",
+    "some_other.instructor@qut.edu.au",
+    "some.tutor@qut.edu.au"
+  ],
+  "num_weeks": 15,
+  "reminder_minutes": 15,
+  "add_week_numbers": true,
+  "send_emails": false,
+  "clear_calendar": true,
+  "clear_passes": 15
+}
