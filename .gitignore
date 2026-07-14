@@ -1,2 +1,8 @@
 *__pycache__*
 data/*
+
+# Python build / editable-install artifacts
+*.egg-info/
+.eggs/
+build/
+dist/
